@@ -1,77 +1,62 @@
 # Network Port Scanner GUI
 
-A lightweight TCP port scanner with a graphical user interface built with Python and Tkinter.
+<p align="center">
+  <img src="screenshot.png" alt="PORTSCAN // ZERO UI" width="700">
+</p>
 
-## Features
+A high-performance, visually stunning multi-threaded TCP port scanner with a retro-futuristic hacker aesthetic. Built for speed and visual clarity.
 
-- **Simple 3-field interface** – enter a target host, start port, and end port
-- **Multi-threaded scanning** – up to 500 concurrent threads for fast results
-- **Service identification** – automatically labels well-known ports (FTP, SSH, HTTP, HTTPS, MySQL, RDP, etc.)
-- **Real-time progress** – progress bar and elapsed-time counter update live during a scan
-- **Stop at any time** – cancel a running scan gracefully
-- **Save results** – export discovered open ports to a `.txt` file
-- **Cross-platform** – runs on Windows, macOS, and Linux
+## ✨ Features
 
-## Requirements
+- **⚡ Multi-Threaded Scanning** – Up to 500+ concurrent workers for lightning-fast port checks.
+- **🌀 Real-Time Radar** – Animate radar sweep visualization with glowing "hits" on discovered open ports.
+- **📟 Terminal Interface Tuning** – Slick scrolling terminal with colored tags (`[OPEN]`) and boot sequence animation.
+- **📊 Live Statistics** – Track progress with detailed metrics:
+  - **Scanned Count**
+  - **Open Ports**
+  - **Elapsed Time**
+  - **Scanning Speed (Ports/s)**
+- **📁 Service Mapping** – Automatically identifies 20+ common services (HTTP, SSH, FTP, MySQL, RDP, etc.).
+- **💾 Result Export** – Export your findings to a cleanly formatted `.txt` report.
+- **🎨 Modern Aesthetic** – Deep-space dark theme with high-contrast accent colors (Cyan, Emerald, Crimson).
 
-- Python 3.7 or newer
-- Tkinter (included in the standard Python distribution; on Debian/Ubuntu install `python3-tk`)
+## 🛠️ Requirements
 
-No third-party packages are required.
+- **Python 3.7+**
+- **Tkinter** (usually comes with Python)
+- No third-party dependencies – pure standard library power.
 
-## Installation
+## 🚀 Installation
 
-```bash
-git clone https://github.com/techtrainer20/nmap_portscan_gui.git
-cd nmap_portscan_gui
-```
+1. **Clone the repository:**
+   ```bash
+   git clone https://github.com/techtrainer20/nmap_portscan_gui.git
+   cd nmap_portscan_gui
+   ```
 
-## Usage
+2. **Run the script:**
+   ```bash
+   python portscanergui.py
+   ```
 
-```bash
-python portscanergui.py
-```
+## 🎮 How to Use
 
-1. Enter the **Target** – an IP address (e.g. `192.168.1.1`) or hostname (e.g. `scanme.nmap.org`).
-2. Set the **Start Port** and **End Port** (defaults: `1` – `1024`).
-3. Click **Start Scan**. Open ports appear in real time in the results pane.
-4. Click **Stop** to cancel a scan early.
-5. After a scan completes, click **Save Results** to write the open-port list to a text file.
+1. **Enter Host:** Provide a target IP address (e.g., `192.168.1.1`) or hostname (e.g., `scanme.nmap.org`).
+2. **Set Range:** Define the start and end ports (defaults: `1` to `1024`).
+3. **Launch Scan:** Click **▶ SCAN** to start. Watch the radar and terminal pulse to life.
+4. **Monitor:** Use the statistics panel to track performance in real-time.
+5. **Stop/Save:** Halt the scan at any point with **■ STOP** and export results with **EXPORT .TXT**.
 
-## Detected Services
+## 🛑 Disclaimer
 
-The following ports are automatically labelled:
+This tool is intended for educational and authorized network security testing only. Scanning networks without permission is illegal. Use responsibly.
 
-| Port | Service   |
-|------|-----------|
-| 21   | FTP       |
-| 22   | SSH       |
-| 23   | Telnet    |
-| 25   | SMTP      |
-| 53   | DNS       |
-| 80   | HTTP      |
-| 110  | POP3      |
-| 143  | IMAP      |
-| 443  | HTTPS     |
-| 3306 | MySQL     |
-| 3389 | RDP       |
-| 5900 | VNC       |
-| 8080 | HTTP-Alt  |
+## 📄 License
 
-Ports not in the list are reported as `Unknown`.
+This project is licensed under the [MIT License](https://opensource.org/licenses/MIT).
 
-## Project Structure
+---
 
-```
-nmap_portscan_gui/
-├── portscanergui.py   # Main application (scanner + GUI)
-└── README.md
-```
-
-## Disclaimer
-
-Use this tool only on hosts and networks you own or have explicit permission to scan. Unauthorized port scanning may be illegal in your jurisdiction.
-
-## License
-
-This project is released under the [MIT License](https://opensource.org/licenses/MIT).
+<p align="center">
+  created / modified by <a href="http://omkarparelkar.com">omkar parelkar</a>
+</p>
